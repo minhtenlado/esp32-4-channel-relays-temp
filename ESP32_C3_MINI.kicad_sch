@@ -9,7 +9,7 @@
 		(date "2026-06-20")
 	)
 	(lib_symbols
-		(symbol "Connector:Screw_Terminal_01x03"
+		(symbol "ESP32_C3_MINI:Screw_Terminal_01x03"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -83,7 +83,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "TerminalBlock*:*"
+			(property "ki_fp_filters" "TerminalBlock*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -268,7 +268,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
+		(symbol "ESP32_C3_MINI:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
 			)
@@ -981,7 +981,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_02x04_Odd_Even"
+		(symbol "ESP32_C3_MINI:Conn_02x04_Odd_Even"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1055,7 +1055,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_2x??_*"
+			(property "ki_fp_filters" "*_2x??_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1313,7 +1313,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C"
+		(symbol "ESP32_C3_MINI:C"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1468,7 +1468,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Fuse"
+		(symbol "ESP32_C3_MINI:Fuse"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1620,7 +1620,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:LED"
+		(symbol "ESP32_C3_MINI:LED"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1708,7 +1708,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(property "ki_fp_filters" "LED*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1821,7 +1821,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R"
+		(symbol "ESP32_C3_MINI:R"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1961,7 +1961,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Varistor"
+		(symbol "ESP32_C3_MINI:Varistor"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2070,7 +2070,7 @@
 					)
 				)
 			)
-			(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
+			(property "Sim.Library" "${KIPRJMOD}/lib/symbols/Simulation_SPICE.sp"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2178,7 +2178,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:1N4007"
+		(symbol "ESP32_C3_MINI:1N4007"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2210,7 +2210,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+			(property "Footprint" "ESP32_C3_MINI:D_DO-41_SOD81_P10.16mm_Horizontal"
 				(at 0 -4.445 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2365,7 +2365,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:SS14"
+		(symbol "ESP32_C3_MINI:SS34"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2388,7 +2388,7 @@
 					)
 				)
 			)
-			(property "Value" "SS14"
+			(property "Value" "SS34"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2398,7 +2398,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Diode_SMD:D_SMA"
+			(property "Footprint" "ESP32_C3_MINI:D_SMA"
 				(at 0 -4.445 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2409,7 +2409,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf"
+			(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2420,7 +2420,7 @@
 					)
 				)
 			)
-			(property "Description" "40V 1A Schottky Diode, SMA"
+			(property "Description" "40V 3A Schottky Diode, SMA"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2453,7 +2453,7 @@
 					)
 				)
 			)
-			(symbol "SS14_0_1"
+			(symbol "SS34_0_1"
 				(polyline
 					(pts
 						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
@@ -2491,7 +2491,7 @@
 					)
 				)
 			)
-			(symbol "SS14_1_1"
+			(symbol "SS34_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -2531,7 +2531,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Isolator:PC817"
+		(symbol "ESP32_C3_MINI:PC817"
 			(pin_names
 				(offset 1.016)
 			)
@@ -2562,7 +2562,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
+			(property "Footprint" "ESP32_C3_MINI:DIP-4_W7.62mm"
 				(at -5.08 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2853,7 +2853,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Power_Protection:PRTR5V0U2X"
+		(symbol "ESP32_C3_MINI:PRTR5V0U2X"
 			(pin_names
 				(offset 0)
 			)
@@ -2882,7 +2882,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-143"
+			(property "Footprint" "ESP32_C3_MINI:SOT-143"
 				(at 1.524 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3237,7 +3237,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RF_Module:ESP32-C3-WROOM-02"
+		(symbol "ESP32_C3_MINI:ESP32-C3-WROOM-02"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3263,7 +3263,7 @@
 					)
 				)
 			)
-			(property "Footprint" "RF_Module:ESP32-C3-WROOM-02"
+			(property "Footprint" "ESP32_C3_MINI:ESP32-C3-WROOM-02"
 				(at 0 0.635 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3676,7 +3676,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:AMS1117-3.3"
+		(symbol "ESP32_C3_MINI:AMS1117-3.3"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3703,7 +3703,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+			(property "Footprint" "ESP32_C3_MINI:SOT-223-3_TabPin2"
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3829,7 +3829,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Relay:Relay_SPDT"
+		(symbol "ESP32_C3_MINI:SANYOU_SRD_Form_C"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3846,7 +3846,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Relay_SPDT"
+			(property "Value" "SANYOU_SRD_Form_C"
 				(at 11.43 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3857,7 +3857,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "ESP32_C3_MINI:Relay_SPDT_SANYOU_SRD_Series_Form_C"
 				(at 11.43 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3869,7 +3869,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "http://www.sanyourelay.ca/public/products/pdf/SRD.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3880,7 +3880,7 @@
 					)
 				)
 			)
-			(property "Description" "Relay SPDT, monostable, EN50005"
+			(property "Description" "Sanyo SRD relay, Single Pole Miniature Power Relay,"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3891,7 +3891,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "1P2T 1-Form-C single pole throw"
+			(property "ki_keywords" "Single Pole Relay SPDT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3902,7 +3902,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Relay?SPDT*"
+			(property "ki_fp_filters" "Relay*SPDT*SANYOU*SRD*Series*Form*C*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3913,7 +3913,7 @@
 					)
 				)
 			)
-			(symbol "Relay_SPDT_0_0"
+			(symbol "SANYOU_SRD_Form_C_0_0"
 				(polyline
 					(pts
 						(xy 7.62 5.08) (xy 7.62 2.54) (xy 6.985 3.175) (xy 7.62 3.81)
@@ -3927,7 +3927,7 @@
 					)
 				)
 			)
-			(symbol "Relay_SPDT_0_1"
+			(symbol "SANYOU_SRD_Form_C_0_1"
 				(rectangle
 					(start -10.16 5.08)
 					(end 10.16 -5.08)
@@ -4036,18 +4036,6 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 5.08) (xy 2.54 2.54) (xy 3.175 3.175) (xy 2.54 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
 						(xy 3.175 0) (xy 3.81 0)
 					)
 					(stroke
@@ -4083,7 +4071,19 @@
 					)
 				)
 			)
-			(symbol "Relay_SPDT_1_1"
+			(symbol "SANYOU_SRD_Form_C_1_1"
+				(polyline
+					(pts
+						(xy 2.54 3.81) (xy 3.175 3.175) (xy 2.54 2.54) (xy 2.54 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
 				(pin passive line
 					(at 5.08 -7.62 90)
 					(length 2.54)
@@ -4094,61 +4094,7 @@
 							)
 						)
 					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 7.62 270)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 7.62 270)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 7.62 270)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A1"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4166,7 +4112,61 @@
 							)
 						)
 					)
-					(number "A2"
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 7.62 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 7.62 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4177,7 +4177,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Sensor_Humidity:SHT31-DIS"
+		(symbol "ESP32_C3_MINI:SHT31-DIS"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -4203,7 +4203,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Sensor_Humidity:Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm"
+			(property "Footprint" "ESP32_C3_MINI:Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm"
 				(at 0 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4438,7 +4438,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "TS-1187A-B-A-B:TS-1187A-B-A-B"
+		(symbol "ESP32_C3_MINI:TS-1187A-B-A-B"
 			(pin_names
 				(offset 1.016)
 			)
@@ -4469,7 +4469,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "TS-1187A-B-A-B:SW_TS-1187A-B-A-B"
+			(property "Footprint" "ESP32_C3_MINI:SW_TS-1187A-B-A-B"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4761,7 +4761,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_BJT:MMBT3904"
+		(symbol "ESP32_C3_MINI:MMBT3904"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -4793,7 +4793,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(property "Footprint" "ESP32_C3_MINI:SOT-23"
 				(at 5.08 -1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5004,7 +5004,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:GND"
+		(symbol "ESP32_C3_MINI:GND"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -5119,7 +5119,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:GND1"
+		(symbol "ESP32_C3_MINI:GND1"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -5234,7 +5234,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:PWR_FLAG"
+		(symbol "ESP32_C3_MINI:PWR_FLAG"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -5915,6 +5915,70 @@
 		(uuid "fdd6ea15-d8c9-463b-81c9-d3f88ce11a79")
 	)
 	(no_connect
+		(at 345.44 74.93)
+		(uuid "485a3ce3-c0a2-4ccc-a4e7-63f545f128ee")
+	)
+	(label "NC1"
+		(at 267.97 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f17508ee-aad1-49e7-b1da-891baaf6c17a")
+	)
+	(label "NO1"
+		(at 267.97 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9e1aaa2a-bed2-4028-b190-6b0836800e60")
+	)
+	(label "NC3"
+		(at 276.86 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b7f65945-ba01-486f-9d48-f4648eb303a7")
+	)
+	(label "NO3"
+		(at 276.86 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e2f723d-1ce4-4dea-8ddc-c11addaf611f")
+	)
+	(label "NC4"
+		(at 271.78 256.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ba86a399-6c97-4eb9-aaf3-1c70e5e8b26e")
+	)
+	(label "NO4"
+		(at 271.78 261.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "89329caa-39d3-403b-8fe5-0ff728fcd112")
+	)
+	(no_connect
 		(at 52.07 58.42)
 		(uuid "3f1cc078-da1c-4015-8ca7-307fb579c044")
 	)
@@ -6045,16 +6109,6 @@
 			(type default)
 		)
 		(uuid "04196794-75d7-4588-8832-f72755393ff8")
-	)
-	(wire
-		(pts
-			(xy 334.01 74.93) (xy 345.44 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04788154-b766-494f-bf56-71c1d78bb6a2")
 	)
 	(wire
 		(pts
@@ -6925,16 +6979,6 @@
 			(type default)
 		)
 		(uuid "496917c2-3055-431b-8d1e-a4d2339028dc")
-	)
-	(wire
-		(pts
-			(xy 334.01 78.74) (xy 334.01 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49770069-88fb-46fd-b772-ed96bf23f3c1")
 	)
 	(wire
 		(pts
@@ -9235,18 +9279,6 @@
 		(uuid "37d74cb7-e80d-4a73-8173-61e1cc0c9823")
 	)
 	(label "+3.3V"
-		(at 334.01 78.74 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right bottom)
-		)
-		(uuid "3ad00abb-f2af-41ce-a8fe-d9f3533b6519")
-	)
-	(label "+3.3V"
 		(at 78.74 231.14 180)
 		(effects
 			(font
@@ -9699,7 +9731,7 @@
 		(uuid "f4f76d8c-c76a-411c-ad43-3c0070eec2d2")
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 102.87 134.62 90)
 		(unit 1)
 		(body_style 1)
@@ -9730,7 +9762,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 102.87 136.398 90)
 			(hide yes)
 			(show_name no)
@@ -9779,7 +9811,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 48.26 251.46 0)
 		(unit 1)
 		(body_style 1)
@@ -9812,7 +9844,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 46.482 251.46 90)
 			(hide yes)
 			(show_name no)
@@ -9861,7 +9893,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 21.59 217.17 0)
 		(unit 1)
 		(body_style 1)
@@ -9939,7 +9971,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 60.96 215.9 0)
 		(unit 1)
 		(body_style 1)
@@ -10017,7 +10049,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:1N4007")
+		(lib_id "ESP32_C3_MINI:1N4007")
 		(at 255.27 38.1 180)
 		(unit 1)
 		(body_style 1)
@@ -10047,7 +10079,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+		(property "Footprint" "ESP32_C3_MINI:D_DO-41_SOD81_P10.16mm_Horizontal"
 			(at 255.27 33.655 0)
 			(hide yes)
 			(show_name no)
@@ -10118,7 +10150,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
+		(lib_id "ESP32_C3_MINI:LED")
 		(at 107.95 139.7 90)
 		(unit 1)
 		(body_style 1)
@@ -10151,7 +10183,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:LED_0603_1608Metric"
 			(at 107.95 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10211,7 +10243,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 236.22 134.62 0)
 		(unit 1)
 		(body_style 1)
@@ -10289,7 +10321,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 85.09 231.14 90)
 		(unit 1)
 		(body_style 1)
@@ -10320,7 +10352,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 85.09 232.918 90)
 			(hide yes)
 			(show_name no)
@@ -10369,7 +10401,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 372.11 63.5 180)
 		(unit 1)
 		(body_style 1)
@@ -10402,7 +10434,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 373.888 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -10451,7 +10483,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
+		(lib_id "ESP32_C3_MINI:USB_C_Receptacle_USB2.0_16P")
 		(at 36.83 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -10482,7 +10514,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+		(property "Footprint" "ESP32_C3_MINI:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 40.64 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -10576,7 +10608,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 207.01 59.69 90)
 		(unit 1)
 		(body_style 1)
@@ -10607,7 +10639,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 207.01 61.468 90)
 			(hide yes)
 			(show_name no)
@@ -10656,8 +10688,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x03")
+		(lib_id "ESP32_C3_MINI:Screw_Terminal_01x03")
 		(at 302.26 120.65 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10690,7 +10723,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock_RND:TerminalBlock_RND_205-00233_1x03_P5.08mm_Horizontal"
+		(property "Footprint" "ESP32_C3_MINI:TerminalBlock_RND_205-00233_1x03_P5.08mm_Horizontal"
 			(at 302.26 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -10742,7 +10775,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "ESP32_C3_MINI:C")
 		(at 95.25 139.7 0)
 		(unit 1)
 		(body_style 1)
@@ -10775,7 +10808,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:C_0603_1608Metric"
 			(at 96.2152 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -10824,7 +10857,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Sensor_Humidity:SHT31-DIS")
+		(lib_id "ESP32_C3_MINI:SHT31-DIS")
 		(at 355.6 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -10857,7 +10890,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Sensor_Humidity:Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm"
+		(property "Footprint" "ESP32_C3_MINI:Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm"
 			(at 355.6 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10927,7 +10960,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Relay:Relay_SPDT")
+		(lib_id "ESP32_C3_MINI:SANYOU_SRD_Form_C")
 		(at 261.62 254 270)
 		(unit 1)
 		(body_style 1)
@@ -10949,8 +10982,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Relay_SPDT"
-			(at 260.3501 265.43 0)
+		(property "Value" "SRD-S-105D"
+			(at 260.3501 264.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10960,7 +10993,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPDT_SANYOU_SRD_Series_Form_C"
+		(property "Footprint" "ESP32_C3_MINI:Relay_SPDT_SANYOU_SRD_Series_Form_C"
 			(at 260.35 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -10972,7 +11005,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.sanyourelay.ca/public/products/pdf/SRD.pdf"
 			(at 261.62 254 0)
 			(hide yes)
 			(show_name no)
@@ -10983,7 +11016,7 @@
 				)
 			)
 		)
-		(property "Description" "Relay SPDT, monostable, EN50005"
+		(property "Description" "Sanyo SRD relay, Single Pole Miniature Power Relay,"
 			(at 261.62 254 0)
 			(hide yes)
 			(show_name no)
@@ -10994,19 +11027,30 @@
 				)
 			)
 		)
-		(pin "11"
+		(property "Spec" "SANYOU, coil 5 VDC 70 ohm 71 mA"
+			(at 261.62 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
 			(uuid "6f568b56-81d6-44af-aa15-3c321ce30724")
 		)
-		(pin "14"
+		(pin "3"
 			(uuid "dd06088b-d468-446f-8268-5d00a27628cf")
 		)
-		(pin "12"
+		(pin "4"
 			(uuid "a01e51b6-74b6-40be-bd22-6a078960e55e")
 		)
-		(pin "A2"
+		(pin "2"
 			(uuid "48b4555f-ddc6-420b-9043-13a43957b9bc")
 		)
-		(pin "A1"
+		(pin "5"
 			(uuid "0dc0f810-c16b-4f16-bb19-1e7f6ef248cc")
 		)
 		(instances
@@ -11019,7 +11063,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Isolator:PC817")
+		(lib_id "ESP32_C3_MINI:PC817")
 		(at 194.31 57.15 0)
 		(unit 1)
 		(body_style 1)
@@ -11050,7 +11094,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-4_W7.62mm_SMDSocket_SmallPads"
+		(property "Footprint" "ESP32_C3_MINI:DIP-4_W7.62mm_SMDSocket_SmallPads"
 			(at 189.23 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -11108,7 +11152,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "ESP32_C3_MINI:C")
 		(at 40.64 139.7 0)
 		(unit 1)
 		(body_style 1)
@@ -11141,7 +11185,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "ESP32_C3_MINI:C_0805_2012Metric"
 			(at 41.6052 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -11190,7 +11234,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Isolator:PC817")
+		(lib_id "ESP32_C3_MINI:PC817")
 		(at 207.01 180.34 0)
 		(unit 1)
 		(body_style 1)
@@ -11221,7 +11265,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-4_W7.62mm_SMDSocket_SmallPads"
+		(property "Footprint" "ESP32_C3_MINI:DIP-4_W7.62mm_SMDSocket_SmallPads"
 			(at 201.93 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -11279,7 +11323,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 213.36 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -11312,7 +11356,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 215.138 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -11361,7 +11405,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "ESP32_C3_MINI:C")
 		(at 115.57 191.77 180)
 		(unit 1)
 		(body_style 1)
@@ -11393,7 +11437,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:C_0603_1608Metric"
 			(at 114.6048 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -11442,7 +11486,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
+		(lib_id "ESP32_C3_MINI:PWR_FLAG")
 		(at 58.42 134.62 0)
 		(unit 1)
 		(body_style 1)
@@ -11520,7 +11564,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS-1187A-B-A-B:TS-1187A-B-A-B")
+		(lib_id "ESP32_C3_MINI:TS-1187A-B-A-B")
 		(at 34.29 242.57 0)
 		(unit 1)
 		(body_style 1)
@@ -11551,7 +11595,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TS-1187A-B-A-B:SW_TS-1187A-B-A-B"
+		(property "Footprint" "ESP32_C3_MINI:SW_TS-1187A-B-A-B"
 			(at 34.29 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -11740,7 +11784,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 74.93 198.12 0)
 		(unit 1)
 		(body_style 1)
@@ -11773,7 +11817,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 73.152 198.12 90)
 			(hide yes)
 			(show_name no)
@@ -11822,7 +11866,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
+		(lib_id "ESP32_C3_MINI:LED")
 		(at 231.14 34.29 0)
 		(unit 1)
 		(body_style 1)
@@ -11852,7 +11896,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:LED_0603_1608Metric"
 			(at 231.14 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -11912,7 +11956,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 59.69 38.1 90)
 		(unit 1)
 		(body_style 1)
@@ -11942,7 +11986,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 59.69 39.878 90)
 			(hide yes)
 			(show_name no)
@@ -11991,7 +12035,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 241.3 34.29 90)
 		(unit 1)
 		(body_style 1)
@@ -12022,7 +12066,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 241.3 36.068 90)
 			(hide yes)
 			(show_name no)
@@ -12071,7 +12115,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:1N4007")
+		(lib_id "ESP32_C3_MINI:1N4007")
 		(at 264.16 102.87 180)
 		(unit 1)
 		(body_style 1)
@@ -12101,7 +12145,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+		(property "Footprint" "ESP32_C3_MINI:D_DO-41_SOD81_P10.16mm_Horizontal"
 			(at 264.16 98.425 0)
 			(hide yes)
 			(show_name no)
@@ -12172,7 +12216,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 212.09 257.81 90)
 		(unit 1)
 		(body_style 1)
@@ -12203,7 +12247,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 212.09 259.588 90)
 			(hide yes)
 			(show_name no)
@@ -12252,7 +12296,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:MMBT3904")
+		(lib_id "ESP32_C3_MINI:MMBT3904")
 		(at 234.95 182.88 0)
 		(unit 1)
 		(body_style 1)
@@ -12285,7 +12329,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "ESP32_C3_MINI:SOT-23"
 			(at 240.03 184.785 0)
 			(hide yes)
 			(show_name no)
@@ -12362,7 +12406,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Relay:Relay_SPDT")
+		(lib_id "ESP32_C3_MINI:SANYOU_SRD_Form_C")
 		(at 257.81 53.34 270)
 		(unit 1)
 		(body_style 1)
@@ -12383,8 +12427,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Relay_SPDT"
-			(at 255.27 65.532 0)
+		(property "Value" "SRD-S-105D"
+			(at 255.27 64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12394,7 +12438,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPDT_SANYOU_SRD_Series_Form_C"
+		(property "Footprint" "ESP32_C3_MINI:Relay_SPDT_SANYOU_SRD_Series_Form_C"
 			(at 256.54 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -12406,7 +12450,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.sanyourelay.ca/public/products/pdf/SRD.pdf"
 			(at 257.81 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -12417,7 +12461,7 @@
 				)
 			)
 		)
-		(property "Description" "Relay SPDT, monostable, EN50005"
+		(property "Description" "Sanyo SRD relay, Single Pole Miniature Power Relay,"
 			(at 257.81 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -12428,19 +12472,30 @@
 				)
 			)
 		)
-		(pin "11"
+		(property "Spec" "SANYOU, coil 5 VDC 70 ohm 71 mA"
+			(at 257.81 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
 			(uuid "827414ba-8156-48fe-b259-79065d2f7660")
 		)
-		(pin "14"
+		(pin "3"
 			(uuid "7d099013-cda3-4ff6-bc74-5824d4219b33")
 		)
-		(pin "12"
+		(pin "4"
 			(uuid "3b1e2e12-94a1-4e1c-bf68-ddfd0273ef0b")
 		)
-		(pin "A2"
+		(pin "2"
 			(uuid "0481a48d-e2b5-4078-9e13-166b416af65b")
 		)
-		(pin "A1"
+		(pin "5"
 			(uuid "25216af7-3f6b-418e-b674-e304c2cfe135")
 		)
 		(instances
@@ -12453,7 +12508,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 237.49 198.12 0)
 		(unit 1)
 		(body_style 1)
@@ -12531,7 +12586,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 69.85 38.1 90)
 		(unit 1)
 		(body_style 1)
@@ -12610,8 +12665,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x03")
+		(lib_id "ESP32_C3_MINI:Screw_Terminal_01x03")
 		(at 285.75 58.42 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12644,7 +12700,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock_RND:TerminalBlock_RND_205-00233_1x03_P5.08mm_Horizontal"
+		(property "Footprint" "ESP32_C3_MINI:TerminalBlock_RND_205-00233_1x03_P5.08mm_Horizontal"
 			(at 285.75 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -12696,7 +12752,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Varistor")
+		(lib_id "ESP32_C3_MINI:Varistor")
 		(at 275.59 199.39 90)
 		(unit 1)
 		(body_style 1)
@@ -12727,7 +12783,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Varistor:RV_Disc_D7mm_W3.5mm_P5mm"
+		(property "Footprint" "ESP32_C3_MINI:RV_Disc_D7mm_W3.5mm_P5mm"
 			(at 275.59 201.168 90)
 			(hide yes)
 			(show_name no)
@@ -12804,7 +12860,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
+		(property "Sim.Library" "${KIPRJMOD}/lib/symbols/Simulation_SPICE.sp"
 			(at 275.59 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -12831,7 +12887,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 228.6 191.77 180)
 		(unit 1)
 		(body_style 1)
@@ -12864,7 +12920,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 230.378 191.77 90)
 			(hide yes)
 			(show_name no)
@@ -12913,7 +12969,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "ESP32_C3_MINI:C")
 		(at 54.61 139.7 0)
 		(unit 1)
 		(body_style 1)
@@ -12946,7 +13002,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:C_0603_1608Metric"
 			(at 55.5752 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -12995,7 +13051,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 255.27 157.48 90)
 		(unit 1)
 		(body_style 1)
@@ -13026,7 +13082,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 255.27 159.258 90)
 			(hide yes)
 			(show_name no)
@@ -13075,7 +13131,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:1N4007")
+		(lib_id "ESP32_C3_MINI:1N4007")
 		(at 266.7 165.1 180)
 		(unit 1)
 		(body_style 1)
@@ -13105,7 +13161,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+		(property "Footprint" "ESP32_C3_MINI:D_DO-41_SOD81_P10.16mm_Horizontal"
 			(at 266.7 160.655 0)
 			(hide yes)
 			(show_name no)
@@ -13176,7 +13232,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 222.25 182.88 90)
 		(unit 1)
 		(body_style 1)
@@ -13207,7 +13263,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 222.25 184.658 90)
 			(hide yes)
 			(show_name no)
@@ -13256,7 +13312,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 214.63 121.92 90)
 		(unit 1)
 		(body_style 1)
@@ -13287,7 +13343,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 214.63 123.698 90)
 			(hide yes)
 			(show_name no)
@@ -13336,7 +13392,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 219.71 264.16 180)
 		(unit 1)
 		(body_style 1)
@@ -13369,7 +13425,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 221.488 264.16 90)
 			(hide yes)
 			(show_name no)
@@ -13418,7 +13474,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 229.87 269.24 0)
 		(unit 1)
 		(body_style 1)
@@ -13496,7 +13552,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 184.15 123.19 0)
 		(unit 1)
 		(body_style 1)
@@ -13574,7 +13630,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Relay:Relay_SPDT")
+		(lib_id "ESP32_C3_MINI:SANYOU_SRD_Form_C")
 		(at 266.7 180.34 270)
 		(unit 1)
 		(body_style 1)
@@ -13596,8 +13652,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Relay_SPDT"
-			(at 265.4301 191.77 0)
+		(property "Value" "SRD-S-105D"
+			(at 265.4301 191 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13607,7 +13663,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPDT_SANYOU_SRD_Series_Form_C"
+		(property "Footprint" "ESP32_C3_MINI:Relay_SPDT_SANYOU_SRD_Series_Form_C"
 			(at 265.43 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -13619,7 +13675,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.sanyourelay.ca/public/products/pdf/SRD.pdf"
 			(at 266.7 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -13630,7 +13686,7 @@
 				)
 			)
 		)
-		(property "Description" "Relay SPDT, monostable, EN50005"
+		(property "Description" "Sanyo SRD relay, Single Pole Miniature Power Relay,"
 			(at 266.7 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -13641,19 +13697,30 @@
 				)
 			)
 		)
-		(pin "11"
+		(property "Spec" "SANYOU, coil 5 VDC 70 ohm 71 mA"
+			(at 266.7 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
 			(uuid "e0f4a33d-4a71-4cef-980f-f121bf1c8ac8")
 		)
-		(pin "14"
+		(pin "3"
 			(uuid "c5a9ee5f-0412-4c47-a04a-4645ccad488c")
 		)
-		(pin "12"
+		(pin "4"
 			(uuid "0f8e630b-9055-4143-a47e-2cfd1ea486fc")
 		)
-		(pin "A2"
+		(pin "2"
 			(uuid "93968648-aa8c-45da-bd1e-06df564ec570")
 		)
-		(pin "A1"
+		(pin "5"
 			(uuid "8008b90d-06e4-4dc5-8e02-f1c1f36a7628")
 		)
 		(instances
@@ -13666,7 +13733,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:AMS1117-3.3")
+		(lib_id "ESP32_C3_MINI:AMS1117-3.3")
 		(at 71.12 134.62 0)
 		(unit 1)
 		(body_style 1)
@@ -13687,7 +13754,7 @@
 				)
 			)
 		)
-		(property "Value" "AMS1117-3.3"
+		(property "Value" "LDL1117S33R"
 			(at 71.12 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13697,7 +13764,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "ESP32_C3_MINI:SOT-223-3_TabPin2"
 			(at 71.12 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -13708,7 +13775,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/ldl1117.pdf"
 			(at 73.66 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -13719,7 +13786,18 @@
 				)
 			)
 		)
-		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
+		(property "Description" "1.2A low dropout regulator, 3.3V fixed output, SOT-223, same pinout as AMS1117"
+			(at 71.12 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C435835"
 			(at 71.12 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -13749,7 +13827,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 175.26 252.73 90)
 		(unit 1)
 		(body_style 1)
@@ -13780,7 +13858,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 175.26 254.508 90)
 			(hide yes)
 			(show_name no)
@@ -13829,7 +13907,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 71.12 151.13 0)
 		(unit 1)
 		(body_style 1)
@@ -13907,7 +13985,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 97.79 248.92 180)
 		(unit 1)
 		(body_style 1)
@@ -13985,7 +14063,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 60.96 198.12 0)
 		(unit 1)
 		(body_style 1)
@@ -14018,7 +14096,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 59.182 198.12 90)
 			(hide yes)
 			(show_name no)
@@ -14067,8 +14145,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x03")
+		(lib_id "ESP32_C3_MINI:Screw_Terminal_01x03")
 		(at 287.02 259.08 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14101,7 +14180,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock_RND:TerminalBlock_RND_205-00233_1x03_P5.08mm_Horizontal"
+		(property "Footprint" "ESP32_C3_MINI:TerminalBlock_RND_205-00233_1x03_P5.08mm_Horizontal"
 			(at 287.02 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -14153,7 +14232,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 177.8 261.62 0)
 		(unit 1)
 		(body_style 1)
@@ -14231,7 +14310,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND1")
+		(lib_id "ESP32_C3_MINI:GND1")
 		(at 20.32 248.92 0)
 		(unit 1)
 		(body_style 1)
@@ -14309,7 +14388,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Varistor")
+		(lib_id "ESP32_C3_MINI:Varistor")
 		(at 265.43 72.39 90)
 		(unit 1)
 		(body_style 1)
@@ -14340,7 +14419,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Varistor:RV_Disc_D7mm_W3.5mm_P5mm"
+		(property "Footprint" "ESP32_C3_MINI:RV_Disc_D7mm_W3.5mm_P5mm"
 			(at 265.43 74.168 90)
 			(hide yes)
 			(show_name no)
@@ -14417,7 +14496,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
+		(property "Sim.Library" "${KIPRJMOD}/lib/symbols/Simulation_SPICE.sp"
 			(at 265.43 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -14444,7 +14523,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 176.53 62.23 0)
 		(unit 1)
 		(body_style 1)
@@ -14522,7 +14601,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 179.07 54.61 90)
 		(unit 1)
 		(body_style 1)
@@ -14553,7 +14632,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 179.07 56.388 90)
 			(hide yes)
 			(show_name no)
@@ -14602,7 +14681,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
+		(lib_id "ESP32_C3_MINI:LED")
 		(at 243.84 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -14633,7 +14712,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:LED_0603_1608Metric"
 			(at 243.84 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -14693,7 +14772,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "ESP32_C3_MINI:C")
 		(at 342.9 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -14726,7 +14805,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:C_0603_1608Metric"
 			(at 343.8652 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -14775,7 +14854,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "ESP32_C3_MINI:C")
 		(at 82.55 139.7 0)
 		(unit 1)
 		(body_style 1)
@@ -14808,7 +14887,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "ESP32_C3_MINI:C_0805_2012Metric"
 			(at 83.5152 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -14857,7 +14936,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:1N4007")
+		(lib_id "ESP32_C3_MINI:1N4007")
 		(at 261.62 238.76 180)
 		(unit 1)
 		(body_style 1)
@@ -14888,7 +14967,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+		(property "Footprint" "ESP32_C3_MINI:D_DO-41_SOD81_P10.16mm_Horizontal"
 			(at 261.62 234.315 0)
 			(hide yes)
 			(show_name no)
@@ -14959,7 +15038,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 123.19 250.19 0)
 		(unit 1)
 		(body_style 1)
@@ -15037,7 +15116,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:MMBT3904")
+		(lib_id "ESP32_C3_MINI:MMBT3904")
 		(at 222.25 59.69 0)
 		(unit 1)
 		(body_style 1)
@@ -15070,7 +15149,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "ESP32_C3_MINI:SOT-23"
 			(at 227.33 61.595 0)
 			(hide yes)
 			(show_name no)
@@ -15147,8 +15226,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x03")
+		(lib_id "ESP32_C3_MINI:Screw_Terminal_01x03")
 		(at 292.1 185.42 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15181,7 +15261,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock_RND:TerminalBlock_RND_205-00233_1x03_P5.08mm_Horizontal"
+		(property "Footprint" "ESP32_C3_MINI:TerminalBlock_RND_205-00233_1x03_P5.08mm_Horizontal"
 			(at 292.1 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -15233,7 +15313,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 102.87 195.58 0)
 		(unit 1)
 		(body_style 1)
@@ -15311,7 +15391,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "ESP32_C3_MINI:C")
 		(at 60.96 210.82 0)
 		(unit 1)
 		(body_style 1)
@@ -15344,7 +15424,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:C_0603_1608Metric"
 			(at 61.9252 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -15393,7 +15473,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 36.83 88.9 0)
 		(unit 1)
 		(body_style 1)
@@ -15471,7 +15551,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 193.04 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -15549,7 +15629,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
+		(lib_id "ESP32_C3_MINI:LED")
 		(at 238.76 228.6 0)
 		(unit 1)
 		(body_style 1)
@@ -15580,7 +15660,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:LED_0603_1608Metric"
 			(at 238.76 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -15640,7 +15720,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Isolator:PC817")
+		(lib_id "ESP32_C3_MINI:PC817")
 		(at 194.31 255.27 0)
 		(unit 1)
 		(body_style 1)
@@ -15671,7 +15751,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-4_W7.62mm_SMDSocket_SmallPads"
+		(property "Footprint" "ESP32_C3_MINI:DIP-4_W7.62mm_SMDSocket_SmallPads"
 			(at 189.23 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -15729,7 +15809,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "ESP32_C3_MINI:C")
 		(at 102.87 191.77 0)
 		(unit 1)
 		(body_style 1)
@@ -15761,7 +15841,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "ESP32_C3_MINI:C_0805_2012Metric"
 			(at 103.8352 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -15810,7 +15890,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 340.36 72.39 270)
 		(unit 1)
 		(body_style 1)
@@ -15889,7 +15969,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:MMBT3904")
+		(lib_id "ESP32_C3_MINI:MMBT3904")
 		(at 233.68 121.92 0)
 		(unit 1)
 		(body_style 1)
@@ -15922,7 +16002,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "ESP32_C3_MINI:SOT-23"
 			(at 238.76 123.825 0)
 			(hide yes)
 			(show_name no)
@@ -15999,7 +16079,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:MMBT3904")
+		(lib_id "ESP32_C3_MINI:MMBT3904")
 		(at 227.33 257.81 0)
 		(unit 1)
 		(body_style 1)
@@ -16032,7 +16112,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "ESP32_C3_MINI:SOT-23"
 			(at 232.41 259.715 0)
 			(hide yes)
 			(show_name no)
@@ -16109,7 +16189,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Isolator:PC817")
+		(lib_id "ESP32_C3_MINI:PC817")
 		(at 199.39 119.38 0)
 		(unit 1)
 		(body_style 1)
@@ -16140,7 +16220,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-4_W7.62mm_SMDSocket_SmallPads"
+		(property "Footprint" "ESP32_C3_MINI:DIP-4_W7.62mm_SMDSocket_SmallPads"
 			(at 194.31 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -16198,7 +16278,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 355.6 88.9 0)
 		(unit 1)
 		(body_style 1)
@@ -16276,7 +16356,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 224.79 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -16354,7 +16434,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 372.11 83.82 180)
 		(unit 1)
 		(body_style 1)
@@ -16387,7 +16467,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 373.888 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -16436,7 +16516,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 250.19 228.6 90)
 		(unit 1)
 		(body_style 1)
@@ -16467,7 +16547,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 250.19 230.378 90)
 			(hide yes)
 			(show_name no)
@@ -16516,7 +16596,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:PRTR5V0U2X")
+		(lib_id "ESP32_C3_MINI:PRTR5V0U2X")
 		(at 81.28 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -16547,7 +16627,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-143"
+		(property "Footprint" "ESP32_C3_MINI:SOT-143"
 			(at 82.804 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -16602,7 +16682,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Varistor")
+		(lib_id "ESP32_C3_MINI:Varistor")
 		(at 269.24 271.78 90)
 		(unit 1)
 		(body_style 1)
@@ -16633,7 +16713,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Varistor:RV_Disc_D7mm_W3.5mm_P5mm"
+		(property "Footprint" "ESP32_C3_MINI:RV_Disc_D7mm_W3.5mm_P5mm"
 			(at 269.24 273.558 90)
 			(hide yes)
 			(show_name no)
@@ -16710,7 +16790,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
+		(property "Sim.Library" "${KIPRJMOD}/lib/symbols/Simulation_SPICE.sp"
 			(at 269.24 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -16737,7 +16817,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 190.5 177.8 90)
 		(unit 1)
 		(body_style 1)
@@ -16768,7 +16848,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 190.5 179.578 90)
 			(hide yes)
 			(show_name no)
@@ -16817,7 +16897,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 223.52 128.27 180)
 		(unit 1)
 		(body_style 1)
@@ -16850,7 +16930,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 225.298 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -16899,7 +16979,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "ESP32_C3_MINI:C")
 		(at 54.61 20.32 0)
 		(unit 1)
 		(body_style 1)
@@ -16932,7 +17012,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:C_0603_1608Metric"
 			(at 55.5752 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -16981,7 +17061,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 102.87 248.92 180)
 		(unit 1)
 		(body_style 1)
@@ -17059,7 +17139,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "ESP32_C3_MINI:GND")
 		(at 45.72 17.78 270)
 		(unit 1)
 		(body_style 1)
@@ -17138,7 +17218,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 182.88 116.84 90)
 		(unit 1)
 		(body_style 1)
@@ -17169,7 +17249,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 182.88 118.618 90)
 			(hide yes)
 			(show_name no)
@@ -17218,7 +17298,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 254 97.79 90)
 		(unit 1)
 		(body_style 1)
@@ -17249,7 +17329,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 254 99.568 90)
 			(hide yes)
 			(show_name no)
@@ -17298,7 +17378,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TS-1187A-B-A-B:TS-1187A-B-A-B")
+		(lib_id "ESP32_C3_MINI:TS-1187A-B-A-B")
 		(at 35.56 205.74 0)
 		(unit 1)
 		(body_style 1)
@@ -17329,7 +17409,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TS-1187A-B-A-B:SW_TS-1187A-B-A-B"
+		(property "Footprint" "ESP32_C3_MINI:SW_TS-1187A-B-A-B"
 			(at 35.56 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -17518,7 +17598,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:SS14")
+		(lib_id "ESP32_C3_MINI:SS34")
 		(at 85.09 25.4 180)
 		(unit 1)
 		(body_style 1)
@@ -17539,7 +17619,7 @@
 				)
 			)
 		)
-		(property "Value" "SS14"
+		(property "Value" "SS34"
 			(at 85.4075 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17549,7 +17629,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "ESP32_C3_MINI:D_SMA"
 			(at 85.09 20.955 0)
 			(hide yes)
 			(show_name no)
@@ -17560,7 +17640,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
 			(at 85.09 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -17571,7 +17651,7 @@
 				)
 			)
 		)
-		(property "Description" "40V 1A Schottky Diode, SMA"
+		(property "Description" "40V 3A Schottky Diode, SMA"
 			(at 85.09 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -17598,7 +17678,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Fuse")
+		(lib_id "ESP32_C3_MINI:Fuse")
 		(at 69.85 25.4 270)
 		(unit 1)
 		(body_style 1)
@@ -17619,7 +17699,7 @@
 				)
 			)
 		)
-		(property "Value" "Fuse"
+		(property "Value" "1.5A Slow"
 			(at 69.85 21.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17629,7 +17709,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+		(property "Footprint" "ESP32_C3_MINI:Fuse_1206_3216Metric"
 			(at 69.85 23.622 90)
 			(hide yes)
 			(show_name no)
@@ -17662,6 +17742,17 @@
 				)
 			)
 		)
+		(property "MPN" "Littelfuse 046801.5NR"
+			(at 69.85 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6cd913b1-ff0d-4923-ace3-16a7d37c8d4c")
 		)
@@ -17678,7 +17769,7 @@
 		)
 	)
 	(symbol
-		(lib_id "RF_Module:ESP32-C3-WROOM-02")
+		(lib_id "ESP32_C3_MINI:ESP32-C3-WROOM-02")
 		(at 123.19 223.52 0)
 		(unit 1)
 		(body_style 1)
@@ -17711,7 +17802,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-C3-WROOM-02"
+		(property "Footprint" "ESP32_C3_MINI:ESP32-C3-WROOM-02"
 			(at 123.19 222.885 0)
 			(hide yes)
 			(show_name no)
@@ -17811,7 +17902,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Relay:Relay_SPDT")
+		(lib_id "ESP32_C3_MINI:SANYOU_SRD_Form_C")
 		(at 264.16 116.84 270)
 		(unit 1)
 		(body_style 1)
@@ -17833,8 +17924,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Relay_SPDT"
-			(at 262.8901 128.27 0)
+		(property "Value" "SRD-S-105D"
+			(at 262.8901 127.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17844,7 +17935,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPDT_SANYOU_SRD_Series_Form_C"
+		(property "Footprint" "ESP32_C3_MINI:Relay_SPDT_SANYOU_SRD_Series_Form_C"
 			(at 262.89 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -17856,7 +17947,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.sanyourelay.ca/public/products/pdf/SRD.pdf"
 			(at 264.16 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -17867,7 +17958,7 @@
 				)
 			)
 		)
-		(property "Description" "Relay SPDT, monostable, EN50005"
+		(property "Description" "Sanyo SRD relay, Single Pole Miniature Power Relay,"
 			(at 264.16 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -17878,19 +17969,30 @@
 				)
 			)
 		)
-		(pin "11"
+		(property "Spec" "SANYOU, coil 5 VDC 70 ohm 71 mA"
+			(at 264.16 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
 			(uuid "c2ddb39e-453b-4d69-955e-e8a831af3917")
 		)
-		(pin "14"
+		(pin "3"
 			(uuid "3c7a1cea-e31e-46a1-bb7b-cbf07919b4fd")
 		)
-		(pin "12"
+		(pin "4"
 			(uuid "10a78424-b047-4b92-bfe7-5db125c957ab")
 		)
-		(pin "A2"
+		(pin "2"
 			(uuid "251c11c7-0fbb-44cc-8660-742375e084c1")
 		)
-		(pin "A1"
+		(pin "5"
 			(uuid "f5c2c4c1-da7e-4400-a22d-2aca81d1258d")
 		)
 		(instances
@@ -17903,7 +18005,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "ESP32_C3_MINI:R")
 		(at 59.69 35.56 270)
 		(unit 1)
 		(body_style 1)
@@ -17933,7 +18035,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:R_0603_1608Metric"
 			(at 59.69 33.782 90)
 			(hide yes)
 			(show_name no)
@@ -17982,7 +18084,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Varistor")
+		(lib_id "ESP32_C3_MINI:Varistor")
 		(at 273.05 135.89 90)
 		(unit 1)
 		(body_style 1)
@@ -18013,7 +18115,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Varistor:RV_Disc_D7mm_W3.5mm_P5mm"
+		(property "Footprint" "ESP32_C3_MINI:RV_Disc_D7mm_W3.5mm_P5mm"
 			(at 273.05 137.668 90)
 			(hide yes)
 			(show_name no)
@@ -18090,7 +18192,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
+		(property "Sim.Library" "${KIPRJMOD}/lib/symbols/Simulation_SPICE.sp"
 			(at 273.05 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -18117,7 +18219,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
+		(lib_id "ESP32_C3_MINI:LED")
 		(at 245.11 157.48 0)
 		(unit 1)
 		(body_style 1)
@@ -18148,7 +18250,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "ESP32_C3_MINI:LED_0603_1608Metric"
 			(at 245.11 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -18208,7 +18310,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_02x04_Odd_Even")
+		(lib_id "ESP32_C3_MINI:Conn_02x04_Odd_Even")
 		(at 82.55 254 0)
 		(unit 1)
 		(body_style 1)
@@ -18239,7 +18341,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical"
+		(property "Footprint" "ESP32_C3_MINI:PinHeader_2x04_P2.54mm_Vertical"
 			(at 82.55 254 0)
 			(hide yes)
 			(show_name no)
@@ -18306,7 +18408,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
+		(lib_id "ESP32_C3_MINI:PWR_FLAG")
 		(at 71.12 148.59 90)
 		(unit 1)
 		(body_style 1)

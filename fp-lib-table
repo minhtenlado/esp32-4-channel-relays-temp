@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ESP32_C3_MINI") (type "KiCad") (uri "${KIPRJMOD}/lib/footprints/ESP32_C3_MINI.pretty") (options "") (descr "Footprint cua bo mach ESP32_C3_MINI"))
+)

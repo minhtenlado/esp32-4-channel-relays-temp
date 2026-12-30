@@ -1,0 +1,32 @@
+(version 1)
+
+# Tiep diem relay (co the noi dien luoi) toi GND, 3.3 V va moi tin hieu: toi thieu 6 mm tren ca hai lop
+(rule "Relay_contact_to_logic"
+	(condition "A.hasNetclass('RELAY_CONTACT') && !B.hasNetclass('RELAY_CONTACT') && !B.hasNetclass('RELAY_COIL') && B.NetName != '/+5V'")
+	(constraint clearance (min 6mm))
+)
+
+# Tiep diem relay toi hai chan cuon day (+5V va cuc C cua transistor): khoang ho do so do chan relay quyet dinh, co xe ranh 1 mm o giua
+(rule "Relay_contact_to_coil"
+	(condition "A.hasNetclass('RELAY_CONTACT') && (B.hasNetclass('RELAY_COIL') || B.NetName == '/+5V')")
+	(constraint clearance (min 3.4mm))
+)
+
+# Giua cac tiep diem voi nhau (chan domino cach 5.08 mm)
+(rule "Relay_contact_to_contact"
+	(condition "A.hasNetclass('RELAY_CONTACT') && B.hasNetclass('RELAY_CONTACT')")
+	(constraint clearance (min 2.5mm))
+)
+
+# Net in cua relay nam tren ranh cach ly, net in cua U1 nam tren o khoet anten: nha san xuat tu cat bo
+(rule "Silkscreen_over_slots_and_edge"
+	(layer "F.Silkscreen")
+	(condition "A.memberOfFootprint('K1') || A.memberOfFootprint('K2') || A.memberOfFootprint('K3') || A.memberOfFootprint('K4') || A.memberOfFootprint('U1')")
+	(constraint silk_clearance (min -20mm))
+)
+
+# Duong ro tren be mat (creepage) giua tiep diem relay va phan dien ap thap, tinh ca duong vong qua ranh
+(rule "Relay_contact_creepage"
+	(condition "A.hasNetclass('RELAY_CONTACT') && !B.hasNetclass('RELAY_CONTACT')")
+	(constraint creepage (min 6mm))
+)

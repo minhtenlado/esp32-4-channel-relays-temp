@@ -1,0 +1,12 @@
+# KiCad: file tạm, lịch sử lưu và trạng thái riêng của từng máy
+.history/
+*.kicad_prl
+*.lck
+*.bak
+*-backups/
+_autosave-*
+fp-info-cache
+
+# Plugin Fabrication Toolkit
+fabrication-toolkit-options.json
+production/backups/

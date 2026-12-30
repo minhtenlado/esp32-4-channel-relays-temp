@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ESP32_C3_MINI") (type "KiCad") (uri "${KIPRJMOD}/lib/symbols/ESP32_C3_MINI.kicad_sym") (options "") (descr "Symbol cua bo mach ESP32_C3_MINI"))
+)
